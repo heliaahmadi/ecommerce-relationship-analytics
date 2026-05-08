@@ -1,0 +1,26 @@
+
+=== GRAPH OUTPUT ===
+
+20712 and 23202 were bought together 99 times.
+22382 and 23301 were bought together 99 times.
+21975 and 22355 were bought together 99 times.
+21034 and 21212 were bought together 99 times.
+22086 and 22726 were bought together 99 times.
+22666 and 84991 were bought together 99 times.
+21484 and 22111 were bought together 99 times.
+21559 and 22326 were bought together 99 times.
+21936 and 23206 were bought together 99 times.
+20727 and 82482 were bought together 99 times.
+
+
+=== LLM OUTPUT ===
+
+
+- Strong co-purchase patterns exist between several product pairs.
+- Some products appear frequently, acting as central nodes in the network.
+- These relationships can be leveraged for recommendations.
+
+Business use cases:
+- Product bundling
+- Recommendation system improvement
+

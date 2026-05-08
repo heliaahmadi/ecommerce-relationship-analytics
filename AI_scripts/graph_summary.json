@@ -1,0 +1,59 @@
+{
+  "top_pairs": [
+    {
+      "product_1": "20712",
+      "product_2": "23202",
+      "count": "99"
+    },
+    {
+      "product_1": "22382",
+      "product_2": "23301",
+      "count": "99"
+    },
+    {
+      "product_1": "21975",
+      "product_2": "22355",
+      "count": "99"
+    },
+    {
+      "product_1": "21034",
+      "product_2": "21212",
+      "count": "99"
+    },
+    {
+      "product_1": "22086",
+      "product_2": "22726",
+      "count": "99"
+    },
+    {
+      "product_1": "22666",
+      "product_2": "84991",
+      "count": "99"
+    },
+    {
+      "product_1": "21484",
+      "product_2": "22111",
+      "count": "99"
+    },
+    {
+      "product_1": "21559",
+      "product_2": "22326",
+      "count": "99"
+    },
+    {
+      "product_1": "21936",
+      "product_2": "23206",
+      "count": "99"
+    },
+    {
+      "product_1": "20727",
+      "product_2": "82482",
+      "count": "99"
+    }
+  ],
+  "summary": "\n- Strong co-purchase patterns exist between several product pairs.\n- Some products appear frequently, acting as central nodes in the network.\n- These relationships can be leveraged for recommendations.\n\nBusiness use cases:\n- Product bundling\n- Recommendation system improvement\n",
+  "use_cases": [
+    "Product bundling",
+    "Recommendation system"
+  ]
+}
